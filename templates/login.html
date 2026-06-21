@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<title>Demo prijava — Seminarski rad ZRS</title>
+<style>
+  body { font-family: Arial, sans-serif; background:#0f1115; color:#eee; display:flex;
+         align-items:center; justify-content:center; height:100vh; margin:0; }
+  .card { background:#1b1e26; padding:32px; border-radius:10px; width:320px;
+          box-shadow:0 4px 20px rgba(0,0,0,.4); }
+  h1 { font-size:18px; margin-top:0; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:4px; font-size:12px; margin-bottom:16px; }
+  .badge.vulnerable { background:#5c1f1f; color:#ffb3b3; }
+  .badge.protected { background:#1f5c2e; color:#b3ffc2; }
+  input { width:100%; padding:10px; margin:6px 0; border-radius:6px; border:1px solid #333;
+          background:#11131a; color:#eee; box-sizing:border-box; }
+  button { width:100%; padding:10px; margin-top:10px; border:none; border-radius:6px;
+           background:#4a6cf7; color:white; font-weight:bold; cursor:pointer; }
+  button:hover { background:#3a58d6; }
+  #result { margin-top:14px; font-size:14px; min-height:20px; }
+  .ok { color:#7CFC9A; }
+  .err { color:#ff8080; }
+  .hint { font-size:12px; color:#888; margin-top:18px; line-height:1.4; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Prijava na sistem</h1>
+  <span class="badge {{ mode }}">{{ 'RANJIV REŽIM (bez zaštite)' if mode == 'vulnerable' else 'ZAŠTIĆEN REŽIM (rate limiting aktivan)' }}</span>
+  <form id="loginForm">
+    <input type="text" id="username" placeholder="Korisničko ime" autocomplete="off">
+    <input type="password" id="password" placeholder="Lozinka" autocomplete="off">
+    <button type="submit">Prijavi se</button>
+  </form>
+  <div id="result"></div>
+  <div class="hint">
+    Ova stranica je deo seminarskog rada iz predmeta "Zaštita računarskih sistema".
+    Koristi se isključivo za lokalnu demonstraciju brute-force napada i mera zaštite.
+  </div>
+</div>
+<script>
+const form = document.getElementById('loginForm');
+const result = document.getElementById('result');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const username = document.getElementById('username').value;
+  const password = document.getElementById('password').value;
+  result.textContent = "Šaljem zahtev...";
+  result.className = "";
+  try {
+    const res = await fetch('/api/login?mode={{ mode }}', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({username, password})
+    });
+    const data = await res.json();
+    result.textContent = data.message;
+    result.className = data.success ? 'ok' : 'err';
+  } catch (err) {
+    result.textContent = "Greška prilikom slanja zahteva.";
+    result.className = 'err';
+  }
+});
+</script>
+</body>
+</html>
