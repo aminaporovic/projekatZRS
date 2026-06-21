@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"name": "env",
+			"path": "../cloud/env"
+		},
+		{
+			"name": "baza",
+			"path": "../cloud/baza"
+		},
+		{
+			"name": "wordpress",
+			"path": "../cloud/wordpress"
+		}
+	]
+}

@@ -1,0 +1,172 @@
+{
+  "target_user": "marko",
+  "mode": "vulnerable",
+  "wordlist_size": 20,
+  "total_attempts": 20,
+  "duration_seconds": 41.0,
+  "password_found": null,
+  "locked_at_attempt": null,
+  "timestamp": "2026-06-21T21:22:31",
+  "details": [
+    {
+      "attempt": 1,
+      "password_tried": "123456",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 2.06
+    },
+    {
+      "attempt": 2,
+      "password_tried": "password",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 4.11
+    },
+    {
+      "attempt": 3,
+      "password_tried": "lozinka",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 6.16
+    },
+    {
+      "attempt": 4,
+      "password_tried": "qwerty",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 8.21
+    },
+    {
+      "attempt": 5,
+      "password_tried": "111111",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 10.26
+    },
+    {
+      "attempt": 6,
+      "password_tried": "12345678",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 12.32
+    },
+    {
+      "attempt": 7,
+      "password_tried": "abc123",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 14.36
+    },
+    {
+      "attempt": 8,
+      "password_tried": "123123",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 16.42
+    },
+    {
+      "attempt": 9,
+      "password_tried": "admin",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 18.47
+    },
+    {
+      "attempt": 10,
+      "password_tried": "letmein",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 20.53
+    },
+    {
+      "attempt": 11,
+      "password_tried": "iloveyou",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 22.57
+    },
+    {
+      "attempt": 12,
+      "password_tried": "1234",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 24.6
+    },
+    {
+      "attempt": 13,
+      "password_tried": "monkey",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 26.65
+    },
+    {
+      "attempt": 14,
+      "password_tried": "dragon",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 28.69
+    },
+    {
+      "attempt": 15,
+      "password_tried": "1q2w3e4r",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 30.75
+    },
+    {
+      "attempt": 16,
+      "password_tried": "sunshine",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 32.82
+    },
+    {
+      "attempt": 17,
+      "password_tried": "master",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 34.87
+    },
+    {
+      "attempt": 18,
+      "password_tried": "welcome",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 36.91
+    },
+    {
+      "attempt": 19,
+      "password_tried": "shadow",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 38.96
+    },
+    {
+      "attempt": 20,
+      "password_tried": "ashley",
+      "success": false,
+      "http_status": 0,
+      "message": "Greška u konekciji: HTTPConnectionPool(host='127.0.0.1', port=5000): Max retries exceeded with url: /api/login?mode=vulnerable (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=5000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+      "elapsed_seconds": 41.0
+    }
+  ]
+}
